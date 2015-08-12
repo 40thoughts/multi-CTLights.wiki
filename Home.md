@@ -1,3 +1,4 @@
-# Welcome to the multi-CTLights wiki!
+# Welcome to the CTLights' wiki !
 
-+ [BOM (Bill of materials)](BOM)
++ [[BOM (Bill of materials)|BOM]]
++ [[License]]
